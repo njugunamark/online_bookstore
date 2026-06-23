@@ -1,0 +1,155 @@
+import {ref, computed} from 'vue'
+import { defineStore } from 'pinia'
+import { id } from 'vuetify/locale'
+
+export const useBooksStore = defineStore('books',{
+    state: () =>{
+       const books= {
+    0:{
+        id:1,
+        Image: "/angels in hell.png",
+        name:"Angels in hell",
+        price: "1800",
+        description:"A young refugee girl battles war, loss, secrets, and survival.",
+        author:"Jayani Mattu",
+        long_description:"In a world marked by suffering and hardship, the story follows characters struggling to find hope amid despair. Through challenges, hidden truths, and emotional trials, the novel explores resilience, courage, and the possibility of redemption.",
+        genre:"Fantasy",
+        rating:"4",
+      },
+    1:{
+        id:2,
+        Image: "/percy jackson-th elast olimpians.png",
+        name:"Percy jackson and the last olimpians",
+        price: "2300",
+        description:"As Olympus faces its darkest hour, one demigod stands between victory and destruction.",
+        author:"Rick Riordan",
+        long_description:"As Kronos and his Titan army launch an all-out assault on New York City, Percy Jackson must lead the defense of Olympus and fulfill a prophecy that could determine the fate of the gods. Filled with action, mythology, and high-stakes battles, this thrilling finale brings Percy's journey to an unforgettable climax.",
+        genre:"Fantasy, Adventure, Young Adult",
+        rating:"3",
+      },
+    2:{
+        id:3,
+        Image: "/the sixth man.png",
+        name:"The sixth man",
+        price: "1500",
+        description:"A mysterious death, buried secrets, and a race against time unravel a conspiracy that could change everything.",
+        author:"David Baldacci",
+        long_description:"When a mysterious death draws investigators Sean King and Michelle Maxwell into a dangerous conspiracy, they uncover secrets stretching far beyond a single crime. As powerful forces work to keep the truth hidden, the pair must risk everything to solve the case.",
+        genre:"Thriller, Mystery, Crime",
+        rating:"3",
+      },
+    3:{
+        id:4,
+        Image: "/fall on your knees.png",
+        name:"Fall on your knees",
+        price: "2170",
+        description:"A family's hidden secrets unravel across generations in a haunting tale of love and betrayal.",
+        author:"Ann-Marie MacDonald",
+        long_description:"Set in Cape Breton, this sweeping family saga follows four sisters whose lives are shaped by tragedy, love, and long-buried secrets. Richly written and emotionally powerful, the novel explores identity, family bonds, and the lasting impact of the past.",
+        genre:"Historical Fiction, Family Saga, Literary Fiction",
+        rating:"4",
+      },
+     4:{
+      id:5,
+        Image: "/house hunter.png",
+        name:"The House Hunt",
+        price: "2170",
+        description:"A house viewing turns into a fight for survival.",
+        author:"C. M. Ewan",
+        long_description:"What begins as a routine search for a new home quickly becomes a nightmare when a stranger refuses to leave. Trapped in a tense and terrifying situation, the protagonist must uncover the truth and escape before the danger closes in. Filled with suspense and unexpected twists, this thriller keeps readers on edge until the end.",
+        genre:"Psychological Thriller, Suspense",
+        rating:"2",
+      },
+    5:{
+      id:6,
+        Image: "/the girl in the sand.png",
+        name:"The Girl in the Sand",
+        price: "2170",
+        description:"An FBI profiler hunts a killer before another victim disappears.",
+        author:"L.T. Vargus & Tim McBain",
+        long_description:"When a young woman's body is discovered in the desert, FBI profiler Violet Darger investigates a case filled with deception, danger, and buried secrets. As the trail leads to a ruthless predator, Violet races against time to stop the killer from claiming another victim.",
+        genre:"Crime Thriller, Mystery, Suspense",
+        rating:"2",
+      },
+      6:{
+         id:7,
+        Image: "/the perfect marriage.png",
+        name:"The Perfect Marriage",
+        price: "2170",
+        description:"A murder accusation shatters a seemingly perfect marriage.",
+        author:"Jeneva Rose",
+        long_description:"Sarah Morgan's successful life is thrown into chaos when her husband is accused of murdering his mistress. Taking on his defense herself, Sarah uncovers shocking betrayals and hidden truths that force her to question everything about her marriage and the people she loves.",
+        genre:"Psychological Thriller, Mystery, Legal Thriller",
+        rating:"4",
+      },
+      7:{
+        id:8,
+        Image: "/the boyfriend.png",
+        name:"The Boyfriend",
+        price: "2170",
+        description:"The perfect boyfriend may be hiding deadly secrets.",
+        author:"Freida McFadden",
+        long_description:"After years of disappointing dates, Sydney believes she has finally found the perfect man. But as unsettling events begin to unfold, she starts to suspect that the man she trusts most may not be who he claims to be. The deeper she digs, the more dangerous the truth becomes.",
+        genre:"Psychological Thriller, Suspense",
+        rating:"3",
+      },
+      8:{
+        id:9,
+        Image: "/The housemaid.png",
+        name:"The Housemaid",
+        price: "2170",
+        description:"A dream job becomes a dangerous nightmare.",
+        author:"Freida McFadden",
+        long_description:"Millie desperately needs a fresh start and accepts a housekeeping job with a wealthy family. However, strange behavior, locked rooms, and unsettling secrets soon reveal that nothing is what it seems. As the truth emerges, Millie finds herself caught in a chilling psychological game.",
+        genre:"Psychological Thriller, Mystery",
+        rating:"4",
+      },
+      9:{
+        id:10,
+        Image: "/verity.png",
+        name:"Verity",
+        price: "2170",
+        description:"A hidden manuscript reveals terrifying secrets.",
+        author:"Colleen Hoover",
+        long_description:"Lowen Ashleigh is hired to finish a bestselling author's book series after an accident leaves the author unable to write. While searching through Verity Crawford's notes, Lowen discovers a disturbing manuscript containing shocking confessions. As she uncovers more secrets, she begins to question everything around her.",
+        genre:"Psychological Thriller, Romance, Mystery",
+        rating:"4",
+      },
+      10:{
+        id:11,
+        Image: "/were like family here.png",
+        name:"We're Like Family Here",
+        price: "2170",
+        description:"A dream job at a prestigious real estate firm becomes a deadly game of ambition, secrets, and betrayal",
+        author:"Jack Dane",
+        long_description:"Ashley Jacobs is thrilled when she lands a position at one of New York City's top real estate brokerages. Hoping for a fresh start, she quickly discovers that success comes at a price. Her coworkers are secretive, her boss demands perfection, and the competition is far more ruthless than she expected. As tensions rise and hidden motives come to light, Ashley realizes she has stepped into a workplace where ambition can turn deadly. Filled with twists, deception, and psychological suspense, We're Like Family Here is a gripping thriller that keeps readers guessing until the final page",
+        genre:"Psychological Thriller, Mystery, Suspense",
+        rating:"4",
+      },
+      11:{ 
+        id:12,
+        Image: "/lucifer.png",
+        name:"Lucifer Book One",
+        price: "2170",
+        description:"A fallen angel abandons Hell, only to be pulled into a battle beyond Heaven and Earth.",
+        author:"Mike Carey",
+        long_description:"Lucifer Morningstar, the former ruler of Hell, has walked away from his throne and chosen a quieter existence on Earth. But when a powerful mission from Heaven reaches him, he is drawn back into a dangerous world of angels, demons, and ancient forces. With enemies gathering and the balance of creation at risk, Lucifer must navigate a deadly game where power, freedom, and destiny collide. Dark, intelligent, and full of mystery, Lucifer Book One explores the choices of a fallen angel who refuses to bow to anyone.",
+        genre:"Dark Fantasy, Graphic Novel, Horror, Supernatural Fiction",
+        rating:"4",
+      },
+} 
+  const selectedBook =ref(null)
+
+  return {
+    books,
+    selectedBook
+  }
+
+    },
+    actions:{
+        updateSelectedBook (payload) {
+            this.selectedBook =payload
+        },
+    },
+    persist: true,
+})
