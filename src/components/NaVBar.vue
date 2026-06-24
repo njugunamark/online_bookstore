@@ -3,7 +3,8 @@
 import {useAuth}  from '../services/Auth'
 import { useRouter } from "vue-router";
 
-const isAutenticated = localStorage.getItem('isAuthenticated')
+const isAuthenticated = localStorage.getItem('isAuthenticated')
+const isAdmin = localStorage.getItem('isAdmin')
 const router = useRouter();
 const { logout } = useAuth()
 
@@ -33,7 +34,6 @@ function logOut(){
     </v-app-bar-title>
         <v-btn to="/">Home</v-btn>
         <v-btn to="/books">Books</v-btn>
-        <v-btn to="/landingpage">Landing page</v-btn>
         <v-btn to="/admin">Admin</v-btn>
         <v-btn to="/cart">Cart</v-btn>
         <v-btn to="/library">Library</v-btn>        

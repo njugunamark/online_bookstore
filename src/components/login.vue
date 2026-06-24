@@ -1,7 +1,7 @@
 <script setup> 
 import { ref } from 'vue'
 import{useAuth} from '../services/Auth'
-import { useRouter } from "vue-router";
+import { useRouter } from "vue-router"
 
 const router = useRouter()
 const{ checkCredentials} =useAuth()
@@ -79,7 +79,7 @@ const rules = {
                           <v-col md="6">
                             <div> 
                                 New user?
-                                <router-link to="/signup"></router-link>
+                                <router-link to="/signup">signup</router-link>
                             </div>
                           </v-col>
                         </v-row>

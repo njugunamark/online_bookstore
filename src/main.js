@@ -24,7 +24,7 @@ const vuetify = createVuetify({
         light:{
             colors:{
                 primary: "#01579B",
-                secondary:"#0277BD",
+                secondary:"#039BE5",
             }
         },
      },

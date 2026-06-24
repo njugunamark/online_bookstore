@@ -24,7 +24,7 @@ export function useAuth() {
                 localStorage.setItem("isAuthenticated", isAuthenticated.value);
                 localStorage.setItem("isAdmin", isAdmin.value);
 
-                return response
+                
             } else {
                 throw new Error('No user found')
             }
